@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Create Account</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient background -->
+  <div class="ambient">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <!-- Glass card -->
+  <div class="card">
+    <h1>Create Account</h1>
+    <p class="subtitle">Create your profile to continue</p>
+
+    <form id="signupForm" novalidate>
+      <div class="grid">
+
+        <div>
+          <label>First Name</label>
+          <input type="text" id="firstName" placeholder="Enter your first name here">
+          <small class="error"></small>
+        </div>
+
+        <div>
+          <label>Last Name</label>
+          <input type="text" id="lastName" placeholder="Enter your last name here">
+          <small class="error"></small>
+        </div>
+
+        <div>
+          <label>Username</label>
+          <input type="text" id="username" placeholder="Enter your username here">
+          <small class="error"></small>
+        </div>
+
+        <div>
+          <label>Phone Number</label>
+          <input type="tel" id="phone" placeholder="Enter your phone number here">
+          <small class="error"></small>
+        </div>
+
+        <div class="full">
+          <label>Email Address</label>
+          <input type="email" id="email" placeholder="Enter your email address here">
+          <small class="error"></small>
+        </div>
+
+        <div>
+          <label>Gender</label>
+          <select id="gender">
+            <option value="">Select your gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+          </select>
+          <small class="error"></small>
+        </div>
+
+        <div>
+          <label>Date of Birth</label>
+          <input type="date" id="dob">
+          <small class="error"></small>
+        </div>
+
+        <div>
+          <label>Country</label>
+          <select id="country">
+            <option value="">Select your country</option>
+            <option>Philippines</option>
+            <option>USA</option>
+            <option>Japan</option>
+          </select>
+          <small class="error"></small>
+        </div>
+
+        <div>
+          <label>Company Name</label>
+          <input type="text" id="company" placeholder="Enter your company name here">
+        </div>
+
+        <div>
+          <label>Password</label>
+          <input type="password" id="password" placeholder="Enter your password here">
+          <small class="error"></small>
+        </div>
+
+        <div>
+          <label>Confirm Password</label>
+          <input type="password" id="confirmPassword" placeholder="Confirm your password here">
+          <small class="error"></small>
+        </div>
+
+      </div>
+
+      <!-- Footer (button only now) -->
+      <div class="form-footer">
+        <button type="submit">Create Account</button>
+      </div>
+
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
